@@ -1,0 +1,41 @@
+{
+  "short_name": "AzKredo",
+  "name": "AzKredo - Sürətli Kredit Xidməti",
+  "description": "Sürətli və təhlükəsiz kredit xidməti. Dərhal kredit təklifi alın!",
+  "icons": [
+    {
+      "src": "azkredo-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "azkredo-logo.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "azkredo-logo.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0ea5e9",
+  "background_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "az",
+  "categories": ["finance", "business"],
+  "shortcuts": [
+    {
+      "name": "Kredit müraciəti",
+      "short_name": "Müraciət",
+      "description": "Yeni kredit müraciəti et",
+      "url": "/",
+      "icons": [{ "src": "azkredo-logo.png", "sizes": "192x192" }]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
